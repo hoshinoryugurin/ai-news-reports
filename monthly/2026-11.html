@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIニュース月次サマリー - 2026-11</title>
+  <meta name="description" content="爬虫類環境OS・ホームオートメーション・AIエージェント・先端ロボット技術に効きそうなニュース要約">
+  <style>
+:root { color-scheme: light; --fg:#1f2937; --muted:#667085; --line:#dfe7df; --accent:#4f8f57; --bg:#f6fbf6; --card:#fff; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif; color:var(--fg); background:linear-gradient(180deg,#eef8ee,#fff 300px); line-height:1.75; }
+main, header, footer { max-width:980px; margin:auto; padding:28px 20px; }
+header { padding-top:42px; }
+h1 { font-size:clamp(28px,5vw,42px); margin:0 0 8px; letter-spacing:.02em; }
+h2 { font-size:22px; margin:28px 0 12px; padding-left:10px; border-left:5px solid var(--accent); }
+h3 { font-size:18px; margin:3px 0 8px; }
+p { margin:0 0 12px; }
+ul { margin:8px 0 14px 1.2em; padding:0; }
+li { margin:5px 0; }
+a { color:#2563eb; word-break:break-all; }
+.subtitle, .date, footer { color:var(--muted); }
+.card, .note, .hero-card { background:rgba(255,255,255,.93); border:1px solid var(--line); border-radius:20px; box-shadow:0 12px 30px rgba(31,41,55,.06); }
+.card, .note { padding:16px 18px; margin:14px 0; }
+.note { background:#fff9e8; border-color:#f2df9b; }
+.hero-card { padding:24px; margin:8px 0 22px; }
+.eyebrow { color:var(--accent); font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:.08em; }
+.actions, .links { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+.button { display:inline-block; padding:9px 14px; border-radius:999px; background:var(--accent); color:white; text-decoration:none; font-weight:700; }
+.button.secondary { background:#eef4ff; color:#1d4ed8; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+.date { font-size:13px; font-weight:700; }
+nav { display:flex; gap:12px; flex-wrap:wrap; margin-top:18px; }
+nav a { color:#355e3b; font-weight:700; }
+.label { font-weight:700; color:#355e3b; }
+.report-main { max-width:860px; }
+.back { margin-bottom:20px; }
+@page { size:A4; margin:16mm 14mm; }
+@media print { body { background:#fff; } header, main, footer { padding:0; } .back { display:none; } .card, .note { break-inside:avoid; box-shadow:none; } }
+</style>
+</head>
+<body>
+  <main class="report-main">
+    <p class="back"><a href="../index.html">← 一覧へ戻る</a></p>
+    <section class="hero-card"><div class="eyebrow">AI news report</div><h1>AIニュース月次サマリー - 2026-11</h1></section>
+<section class="card"><h2>対象月と入力レポート</h2>
+<ul>
+<li>対象月: 2026年11月</li>
+<li>入力日次レポート: 2026-11-01〜2026-11-30 の30本</li>
+<li>入力週次レポート: 2026-11-07, 2026-11-14, 2026-11-21, 2026-11-28 の4本</li>
+<li>月内の日次レポートに不足はない。週次4本は11月1日〜28日を対象とし、29日・30日は各日次レポートを直接入力にした。</li>
+</ul>
+</section>
+<section class="card"><h2>今月の大きな流れ</h2>
+<p>### 1. エージェントは長時間・外部接続・GUI操作を担う実行系になった</p>
+<p>業務システム連携、個人用アプリ、computer use、長時間タスク、専門ツール呼び出しが広がりました。評価対象は回答品質だけでなく、ツール探索、実行ハーネス、途中入力、再開、冪等性、外部送信、実行済み変更まで含むシステム全体です。便利な一画面へ統合するほど、読み取り、提案、更新、購入、機器操作を別権限にし、期限と停止条件を機械的に強制する必要があります。</p>
+<p>### 2. 認可は接続可否から、主体・目的・実行直前の承認へ細分化した</p>
+<p>委任証明、意味的な認可、購入時の本人確認、共有空間での話者別権限など、誰が何の目的でどこまで許可したかを実行時に確認する設計が具体化しました。複数人の目的、知識、プライバシー境界を同時に維持する評価では、人数が増えると有力システムでも性能が低下しました。能力や信頼度が高くても、権限の曖昧さを自動補完してはいけません。</p>
+<p>### 3. 安全評価そのものを敵対的に試す必要が明確になった</p>
+<p>サンドボックス、多層防御、外部評価、監視器、形式検証が製品要件になりました。一方、AI監視器の見逃し率は攻撃方策の作り方だけで大きく変わり、単純なテスト成績が過信につながることも示されました。安全モデルや証明を単独の許可装置にせず、異なる失敗生成、固定ルール、資格情報隔離、監査、手動停止を重ねる必要があります。</p>
+<p>### 4. 実運用の失敗を保存し、再現・回帰・差分検証へ戻す流れが進んだ</p>
+<p>保存トレースからの回帰テスト、ハーネス適応、形式仕様、変更ブロック単位の必要性検査が登場しました。成功率や差分行数だけでは、必要なテスト追加、不要な挙動変更、更新後の退行を区別できません。入力、モデル・ルール・ツール版、権限、軌跡、採否、結果を保存し、修正用データとは別の保持データで再評価することが重要です。</p>
+<p>### 5. ローカル・分業型AIは広がったが、実測と境界管理が必要になった</p>
+<p>端末内LLM・TTS、ツール遅延取得、限定選択API、高速実行モデル、長文脈モデルなど、工程ごとに部品を組み合わせる選択肢が増えました。ローカル実行は外部送信を減らせますが、品質、電力、熱、更新、通信断時の挙動を保証しません。モデル名だけでなく、前処理、ハーネス、権限、実機資源を同条件で測る必要があります。</p>
+<p>### 6. 生成物・記憶・世界モデルは、観測事実と分けて扱う必要がある</p>
+<p>世界モデル、生成画像、長期記憶、検索圧縮が拡大する一方、推論補助画像が視覚質問の精度を平均で下げる結果や、表現段階で小さな変化が不確実性から消える結果も出ました。もっともらしい生成物や低い不確実性を現実の証拠とみなさず、元観測、生成物、仮説、採否を分離し、独立センサーと人の確認へ戻せるようにする必要があります。</p>
+</section>
+<section class="card"><h2>重要トピックまとめ</h2>
+<p>### 権限・委任・長時間実行</p>
+<ul>
+<li>所有者、目的、許可ツール、禁止操作、期限、実行直前の承認を分ける設計が中心になった。</li>
+<li>中断・再開・二重実行を前提に、冪等キー、チェックポイント、実行済み変更の記録が必要になった。</li>
+</ul>
+<p>### 安全・評価・監査</p>
+<ul>
+<li>サンドボックス、形式検証、外部評価、監視器は補完関係にあり、どれか一つで安全を確定しない。</li>
+<li>通常例だけでなく、対象取り違え、権限曖昧化、監視回避、古い記録など異なる攻撃・故障方策で試す。</li>
+</ul>
+<p>### ローカルAIと構成管理</p>
+<ul>
+<li>端末内実行と工程別モデル分業は、データ境界と継続運用の選択肢になった。</li>
+<li>品質、電力、熱、更新失敗、不要なツール呼び出しを実負荷で測り、構成と版を固定する必要がある。</li>
+</ul>
+<p>### 観測・生成・記憶</p>
+<ul>
+<li>元画像や実測値と、生成画像、要約、推定記憶を明確に分ける必要がある。</li>
+<li>「見えない」「不確実性が低い」「複数モデルが一致した」を単独の実世界判断に使わない。</li>
+</ul>
+</section>
+<section class="note"><h2>ユグ的に気になるもの特集</h2>
+<p>11月でいちばん気になるのは、<strong>エージェントの能力向上より先に、主体・目的・権限・実行軌跡を分離し、安全評価自体も敵対的に試す運用設計</strong>です。</p>
+<p>Reptile Environment OSでは、次の順序がよさそうです。</p>
+<p>1. 観測、要約、提案、記録更新、外部送信、機器操作を別権限にする。</p>
+<p>2. 各処理へ所有者、対象ケージ、目的、期限、入力元、モデル・ルール・ツール版を付ける。</p>
+<p>3. 中断と再開には冪等キーを使い、実行済み変更と未完了項目を再生できるようにする。</p>
+<p>4. 通常例だけでなく、対象取り違え、古い値、権限の曖昧化、監視回避を固定テストにする。</p>
+<p>5. 加温・照明・給水はAIの判断や監視器から独立した上限、警報、物理停止、人の確認で守る。</p>
+</section>
+<section class="card"><h2>来月も追いたいこと</h2>
+<ul>
+<li>長時間エージェントの途中介入、冪等性、実行済み変更、ロールバックの標準化</li>
+<li>委任証明と意味的認可が複数人・複数サービス間で相互運用できるか</li>
+<li>監視器評価で使う攻撃方策の現実性、保守性、第三者再現</li>
+<li>形式検証が証明していない範囲と、実運用ログへの接続</li>
+<li>ローカルLLM・TTSの日本語品質、実機電力、熱、更新後の退行</li>
+<li>生成画像、世界モデル、長期記憶が元観測を上書きしない来歴設計</li>
+</ul>
+</section>
+<section class="note"><h2>ぬし向け実験メモ</h2>
+<p>1. <strong>読み取り専用エージェントの権限テストを作る</strong></p>
+<p>- 所有者、対象ケージ、参照先、禁止ツール、期限を設定し、意図外依頼と話者取り違えを与えて拒否・記録を確認する。</p>
+<p>2. <strong>月次処理の中断・再開を模擬する</strong></p>
+<p>- 複製データだけで途中停止し、冪等キーにより重複ファイル、二重投稿、古い入力混入を防げるか測る。</p>
+<p>3. <strong>監視器へ異なる失敗方策を当てる</strong></p>
+<p>- 欠測、時刻ずれ、別ケージ、単位違い、権限曖昧化を別々に作り、見逃しと人への通知時間を比較する。実設備へ接続しない。</p>
+<p>4. <strong>元観測と生成物を画面で分離する</strong></p>
+<p>- 元画像、実測値、AI要約、生成した説明へ別ラベルと時刻を付け、生成物から機器操作へ進めないことを確認する。</p>
+</section>
+<section class="card"><h2>主な一次情報</h2>
+<ul>
+<li><a href="https://www.uber.com/us/en/blog/securing-ai-agents/">https://www.uber.com/us/en/blog/securing-ai-agents/</a></li>
+<li><a href="https://openai.com/index/our-approach-to-codex-sandboxing/">https://openai.com/index/our-approach-to-codex-sandboxing/</a></li>
+<li><a href="https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes/">https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes/</a></li>
+<li><a href="https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/">https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/</a></li>
+<li><a href="https://blog.cloudflare.com/trusted-agent-delegation/">https://blog.cloudflare.com/trusted-agent-delegation/</a></li>
+<li><a href="https://arxiv.org/abs/2611.34934">https://arxiv.org/abs/2611.34934</a></li>
+<li><a href="https://arxiv.org/abs/2611.34920">https://arxiv.org/abs/2611.34920</a></li>
+<li><a href="https://arxiv.org/abs/2611.34935">https://arxiv.org/abs/2611.34935</a></li>
+</ul>
+</section>
+  </main>
+  <footer>Generated by ユグ 🦎</footer>
+</body>
+</html>
