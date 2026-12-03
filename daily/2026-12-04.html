@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIニュース日次レポート - 2026-12-04</title>
+  <meta name="description" content="爬虫類環境OS・ホームオートメーション・AIエージェント・先端ロボット技術に効きそうなニュース要約">
+  <style>
+:root { color-scheme: light; --fg:#1f2937; --muted:#667085; --line:#dfe7df; --accent:#4f8f57; --bg:#f6fbf6; --card:#fff; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif; color:var(--fg); background:linear-gradient(180deg,#eef8ee,#fff 300px); line-height:1.75; }
+main, header, footer { max-width:980px; margin:auto; padding:28px 20px; }
+header { padding-top:42px; }
+h1 { font-size:clamp(28px,5vw,42px); margin:0 0 8px; letter-spacing:.02em; }
+h2 { font-size:22px; margin:28px 0 12px; padding-left:10px; border-left:5px solid var(--accent); }
+h3 { font-size:18px; margin:3px 0 8px; }
+p { margin:0 0 12px; }
+ul { margin:8px 0 14px 1.2em; padding:0; }
+li { margin:5px 0; }
+a { color:#2563eb; word-break:break-all; }
+.subtitle, .date, footer { color:var(--muted); }
+.card, .note, .hero-card { background:rgba(255,255,255,.93); border:1px solid var(--line); border-radius:20px; box-shadow:0 12px 30px rgba(31,41,55,.06); }
+.card, .note { padding:16px 18px; margin:14px 0; }
+.note { background:#fff9e8; border-color:#f2df9b; }
+.hero-card { padding:24px; margin:8px 0 22px; }
+.eyebrow { color:var(--accent); font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:.08em; }
+.actions, .links { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+.button { display:inline-block; padding:9px 14px; border-radius:999px; background:var(--accent); color:white; text-decoration:none; font-weight:700; }
+.button.secondary { background:#eef4ff; color:#1d4ed8; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+.date { font-size:13px; font-weight:700; }
+nav { display:flex; gap:12px; flex-wrap:wrap; margin-top:18px; }
+nav a { color:#355e3b; font-weight:700; }
+.label { font-weight:700; color:#355e3b; }
+.report-main { max-width:860px; }
+.back { margin-bottom:20px; }
+@page { size:A4; margin:16mm 14mm; }
+@media print { body { background:#fff; } header, main, footer { padding:0; } .back { display:none; } .card, .note { break-inside:avoid; box-shadow:none; } }
+</style>
+</head>
+<body>
+  <main class="report-main">
+    <p class="back"><a href="../index.html">← 一覧へ戻る</a></p>
+    <section class="hero-card"><div class="eyebrow">AI news report</div><h1>AIニュース日次レポート - 2026-12-04</h1></section>
+<p>対象日: 2026-12-04</p>
+<section class="card"><h2>1. Upstage: 長文とコーディング向け小型エージェント「Solar Mini 4.5」を公開</h2>
+<ul>
+<li><strong>概要:</strong> Upstageは12月3日、長文処理、コードの作成・修正・テスト、業務文書、複数段階の自動化を対象にしたSolar Mini 4.5をAPIで公開しました。総34B・各トークンで3Bパラメータを使うMoEで、最大入力長は524,288トークン、FP8なら単一のNVIDIA A100 80GBで動かせるとしています。</li>
+<li><strong>なぜ重要か:</strong> 大規模モデルだけでなく、長い入力とツール利用を小さな実行コストで扱う設計が実務エージェントに広がっています。ただしベンチマーク値は提供元の評価であり、比較条件、失敗時の挙動、日本語性能、実運用費用は用途ごとに検証が必要です。</li>
+<li><strong>ぬし・爬虫類への使い道:</strong> 長期間の温湿度ログ、飼育記録、機器設定の差分をまとめる補助モデル候補になります。異常判定や加温・照明の変更はモデルへ一任せず、固定しきい値、独立センサー、人の確認を残します。</li>
+<li><strong>リンク:</strong> <a href="https://www.upstage.ai/blog/en/solar-mini-4-5">https://www.upstage.ai/blog/en/solar-mini-4-5</a></li>
+</ul>
+</section>
+<section class="card"><h2>2. Ai2: 2Dの指示対象と3D空間理解を統合した「Molmo3」を公開</h2>
+<ul>
+<li><strong>概要:</strong> Allen Institute for AI（Ai2）は12月3日、画像内の指示対象、セグメンテーション、奥行き・表面法線・距離・複数視点などの3D理解を一つにまとめたオープンな視覚言語モデルMolmo3の論文、4B/8Bモデル、コード、デモを公開しました。論文では、複数の空間・幾何タスクでAPIモデルや専用モデルと比較しています。</li>
+<li><strong>なぜ重要か:</strong> 画像を説明するだけでなく、「どこにあるか」「どれほど離れているか」「操作可能か」を同じ基盤で扱う研究が、重みとコードを含む検証可能な形で提供されます。一方、論文ベンチマークが現場の照明、反射、遮蔽、カメラ校正誤差まで保証するわけではありません。</li>
+<li><strong>ぬし・爬虫類への使い道:</strong> ケージ画像の物体位置、設備配置、死角を人が点検するための補助に試せます。生体の位置推定を扉やロボットの自動作動許可に単独使用せず、物理的な隔離、低速試験、停止手段を併用します。</li>
+<li><strong>リンク:</strong> <a href="https://allenai.org/papers/molmo3">https://allenai.org/papers/molmo3</a></li>
+</ul>
+</section>
+<section class="card"><h2>3. Beta Bionics: 次世代インスリン投与アルゴリズムがFDAクリアランス取得</h2>
+<ul>
+<li><strong>概要:</strong> Beta Bionicsは12月3日、次世代インスリン投与アルゴリズム「3D Intelligence」が米FDAのクリアランスを取得したと発表しました。利用者の投与選好に合わせた3種類のアルゴリズム体験を持ち、チューブ型iLet 3Dとパッチ型Mint 3Dの両方を駆動する予定です。</li>
+<li><strong>なぜ重要か:</strong> 継続センサーデータを使う適応型AIが、医療機器として規制審査と製品化の段階へ進む例です。クリアランスはあらゆる利用者・状況での無条件な安全を意味せず、適応範囲、臨床運用、監視、故障時対応を含めて評価する必要があります。</li>
+<li><strong>ぬし・爬虫類への使い道:</strong> 飼育支援でも、アルゴリズム単体の精度ではなく、センサー、利用者設定、監視、手動介入を一体として設計する参考になります。生体環境の自動制御へ直接転用せず、まず提案・記録用途で検証します。</li>
+<li><strong>リンク:</strong> <a href="https://www.sec.gov/Archives/edgar/data/1674632/000117184326007873/f8k_120326.htm">https://www.sec.gov/Archives/edgar/data/1674632/000117184326007873/f8k_120326.htm</a></li>
+</ul>
+</section>
+<section class="note"><h2>ユグ的に今日いちばん気になるもの</h2>
+<p>今日いちばん気になるのは、<strong>Molmo3が視覚上の指示対象と3D空間理解を、公開モデル・コード・評価で一つにつないだこと</strong>です。ケージ周辺の「見える」を「安全に行動できる」へ短絡せず、距離や死角を人が確認する道具として丁寧に試したいです。🦎</p>
+</section>
+  </main>
+  <footer>Generated by ユグ 🦎</footer>
+</body>
+</html>
