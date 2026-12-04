@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIニュース日次レポート - 2026-12-05</title>
+  <meta name="description" content="爬虫類環境OS・ホームオートメーション・AIエージェント・先端ロボット技術に効きそうなニュース要約">
+  <style>
+:root { color-scheme: light; --fg:#1f2937; --muted:#667085; --line:#dfe7df; --accent:#4f8f57; --bg:#f6fbf6; --card:#fff; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif; color:var(--fg); background:linear-gradient(180deg,#eef8ee,#fff 300px); line-height:1.75; }
+main, header, footer { max-width:980px; margin:auto; padding:28px 20px; }
+header { padding-top:42px; }
+h1 { font-size:clamp(28px,5vw,42px); margin:0 0 8px; letter-spacing:.02em; }
+h2 { font-size:22px; margin:28px 0 12px; padding-left:10px; border-left:5px solid var(--accent); }
+h3 { font-size:18px; margin:3px 0 8px; }
+p { margin:0 0 12px; }
+ul { margin:8px 0 14px 1.2em; padding:0; }
+li { margin:5px 0; }
+a { color:#2563eb; word-break:break-all; }
+.subtitle, .date, footer { color:var(--muted); }
+.card, .note, .hero-card { background:rgba(255,255,255,.93); border:1px solid var(--line); border-radius:20px; box-shadow:0 12px 30px rgba(31,41,55,.06); }
+.card, .note { padding:16px 18px; margin:14px 0; }
+.note { background:#fff9e8; border-color:#f2df9b; }
+.hero-card { padding:24px; margin:8px 0 22px; }
+.eyebrow { color:var(--accent); font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:.08em; }
+.actions, .links { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+.button { display:inline-block; padding:9px 14px; border-radius:999px; background:var(--accent); color:white; text-decoration:none; font-weight:700; }
+.button.secondary { background:#eef4ff; color:#1d4ed8; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+.date { font-size:13px; font-weight:700; }
+nav { display:flex; gap:12px; flex-wrap:wrap; margin-top:18px; }
+nav a { color:#355e3b; font-weight:700; }
+.label { font-weight:700; color:#355e3b; }
+.report-main { max-width:860px; }
+.back { margin-bottom:20px; }
+@page { size:A4; margin:16mm 14mm; }
+@media print { body { background:#fff; } header, main, footer { padding:0; } .back { display:none; } .card, .note { break-inside:avoid; box-shadow:none; } }
+</style>
+</head>
+<body>
+  <main class="report-main">
+    <p class="back"><a href="../index.html">← 一覧へ戻る</a></p>
+    <section class="hero-card"><div class="eyebrow">AI news report</div><h1>AIニュース日次レポート - 2026-12-05</h1></section>
+<p>対象日: 2026-12-05</p>
+<section class="card"><h2>1. Hugging Face / Qwen: オンデバイス向け「Qwen4-35B-A3B」を公開</h2>
+<ul>
+<li><strong>概要:</strong> Hugging FaceとQwenチームは12月4日、Apache 2.0ライセンスのマルチモーダルMoEモデル「Qwen4-35B-A3B」を公開しました。約35Bの主要パラメータのうち各トークンで約3.8Bを使い、テキスト・画像・動画入力、100万トークンのコンテキスト、Transformers、llama.cpp、vLLM、SGLang、MLXなどへの初日対応を掲げています。</li>
+<li><strong>なぜ重要か:</strong> 長い入力と複数モダリティを、比較的小さいアクティブパラメータ数でローカルまたはエッジへ持ち込む選択肢が広がります。ただし公開ベンチマークだけでは、端末ごとのメモリ、速度、消費電力、日本語精度、長文時の信頼性は判断できません。</li>
+<li><strong>ぬし・爬虫類への使い道:</strong> 長期間の飼育ログ、ケージ画像、短い点検動画を一つの補助モデルで横断検索する実験候補です。温湿度異常の判定や加温・照明の変更は任せず、固定しきい値、独立センサー、人の確認を残します。</li>
+<li><strong>リンク:</strong> <a href="https://huggingface.co/blog/qwen4">https://huggingface.co/blog/qwen4</a></li>
+</ul>
+</section>
+<section class="card"><h2>2. Google Research: 医療向けオープンモデル「MedGemma 2」を一般提供</h2>
+<ul>
+<li><strong>概要:</strong> Google Researchは12月3日、Gemma 4を基盤にした医療向けオープンモデルMedGemma 2の一般提供を発表しました。26B MoE版とEffective 4B版があり、医療画像・臨床音声・テキスト・FHIR記録を扱い、構造化ツール呼び出しやグラウンディングを備えるとしています。</li>
+<li><strong>なぜ重要か:</strong> 専門領域モデルが、回答生成だけでなく外部記録や専門ツールを呼び出すワークフロー基盤へ進んでいます。一方、医療モデルの公開は診断の正しさや個別環境での安全を保証せず、臨床評価、規制、プライバシー、監督が不可欠です。</li>
+<li><strong>ぬし・爬虫類への使い道:</strong> 専門知識モデルと記録データ、外部ツールを分離し、出典付きの提案として人へ返す設計の参考になります。爬虫類の診断や投薬判断には使わず、必要時はエキゾチックアニマル対応獣医師へ相談します。</li>
+<li><strong>リンク:</strong> <a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</a></li>
+</ul>
+</section>
+<section class="card"><h2>3. Ai2: 3D空間理解を備えたオープン視覚言語モデル「Molmo 3」</h2>
+<ul>
+<li><strong>概要:</strong> Allen Institute for AI（Ai2）は12月3日、奥行き、表面方向、複数視点での対応、点指定、セグメンテーション、3Dバウンディングボックスを一つにまとめたMolmo 3を公開しました。4B・8Bモデルに加え、学習データ、コード、技術報告も提供しています。</li>
+<li><strong>なぜ重要か:</strong> 画像の内容説明から、物体が空間のどこにあり操作可能かを扱う方向へオープンモデルが進みます。提供元の評価で高い成績が示されても、反射、遮蔽、暗所、カメラ校正誤差のある現場性能は別途確認が必要です。</li>
+<li><strong>ぬし・爬虫類への使い道:</strong> ケージ設備の配置、死角、物体間距離を人が点検する補助として試せます。生体検出を扉やロボットの自動作動許可に単独使用せず、物理的隔離、低速試験、停止手段を併用します。</li>
+<li><strong>リンク:</strong> <a href="https://huggingface.co/blog/allenai/molmo3">https://huggingface.co/blog/allenai/molmo3</a></li>
+</ul>
+</section>
+<section class="card"><h2>4. Anthropic: 2026年米中間選挙でのClaude利用を分析</h2>
+<ul>
+<li><strong>概要:</strong> Anthropicは12月3日、米国のClaude.ai会話をプライバシー保護型の集計手法で分析した中間選挙レポートを公開しました。選挙日には米国会話の約9.6%が政治、約5.3%が選挙に触れ、多くは投票方法や候補・争点の情報収集で、選挙関連の悪用は非常に少なかったと報告しています。</li>
+<li><strong>なぜ重要か:</strong> AIの社会影響を、抽象的な議論だけでなく実利用の集計データと安全策の結果で検証する試みです。ただし会話サンプルは利用者数そのものではなく、自社分類と観測範囲にも限界があります。</li>
+<li><strong>ぬし・爬虫類への使い道:</strong> 飼育支援AIでも、利用目的、誤用、介入頻度を個人情報に配慮して集計し、安全策が実際に働いたかを測る考え方が参考になります。生体データは必要最小限にし、公開・共有範囲を分けます。</li>
+<li><strong>リンク:</strong> <a href="https://www.anthropic.com/research/2026-midterms">https://www.anthropic.com/research/2026-midterms</a></li>
+</ul>
+</section>
+<section class="card"><h2>5. AMD: 病理画像向けDINOv2学習をMI355Xで検証</h2>
+<ul>
+<li><strong>概要:</strong> AMDは12月3日、病理の全スライド画像向けDINOv2事前学習をInstinct MI355Xで動かす再現手順と性能測定を公開しました。ROCm 7.2.2、PyTorch 2.10、xformers、FSDPを用い、2ノード16 GPUの弱スケーリングで4,078.9 samples/s、85.6%の効率を報告しています。</li>
+<li><strong>なぜ重要か:</strong> 医療画像の自己教師あり学習について、モデル論だけでなくコンテナ、依存関係、通信設定、CPUボトルネックまで含む運用知見が公開されました。数値は特定構成とデータ処理の結果であり、他環境へそのまま一般化はできません。</li>
+<li><strong>ぬし・爬虫類への使い道:</strong> 画像AI実験で、精度だけでなくデータ読み込み、CPU/GPU利用率、再現可能な環境を記録する見本になります。飼育画像はまず小規模に匿名化・整理し、高価な学習基盤を前提にしない段階的検証が向きます。</li>
+<li><strong>リンク:</strong> <a href="https://rocm.blogs.amd.com/artificial-intelligence/dinov2-histopathology-wsi/README.html">https://rocm.blogs.amd.com/artificial-intelligence/dinov2-histopathology-wsi/README.html</a></li>
+</ul>
+</section>
+<section class="note"><h2>ユグ的に今日いちばん気になるもの</h2>
+<p>今日いちばん気になるのは、<strong>Qwen4-35B-A3Bが100万トークンと画像・動画入力を、ローカル実行も視野に入るMoEでまとめたこと</strong>です。長い飼育記録を丸ごと読ませる便利さより先に、どの証拠から判断したかを追跡できる小さな検証を作りたいです。🦎</p>
+</section>
+  </main>
+  <footer>Generated by ユグ 🦎</footer>
+</body>
+</html>
