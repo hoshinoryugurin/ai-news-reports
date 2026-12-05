@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIニュース週間サマリー - 2026-12-05</title>
+  <meta name="description" content="爬虫類環境OS・ホームオートメーション・AIエージェント・先端ロボット技術に効きそうなニュース要約">
+  <style>
+:root { color-scheme: light; --fg:#1f2937; --muted:#667085; --line:#dfe7df; --accent:#4f8f57; --bg:#f6fbf6; --card:#fff; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif; color:var(--fg); background:linear-gradient(180deg,#eef8ee,#fff 300px); line-height:1.75; }
+main, header, footer { max-width:980px; margin:auto; padding:28px 20px; }
+header { padding-top:42px; }
+h1 { font-size:clamp(28px,5vw,42px); margin:0 0 8px; letter-spacing:.02em; }
+h2 { font-size:22px; margin:28px 0 12px; padding-left:10px; border-left:5px solid var(--accent); }
+h3 { font-size:18px; margin:3px 0 8px; }
+p { margin:0 0 12px; }
+ul { margin:8px 0 14px 1.2em; padding:0; }
+li { margin:5px 0; }
+a { color:#2563eb; word-break:break-all; }
+.subtitle, .date, footer { color:var(--muted); }
+.card, .note, .hero-card { background:rgba(255,255,255,.93); border:1px solid var(--line); border-radius:20px; box-shadow:0 12px 30px rgba(31,41,55,.06); }
+.card, .note { padding:16px 18px; margin:14px 0; }
+.note { background:#fff9e8; border-color:#f2df9b; }
+.hero-card { padding:24px; margin:8px 0 22px; }
+.eyebrow { color:var(--accent); font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:.08em; }
+.actions, .links { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+.button { display:inline-block; padding:9px 14px; border-radius:999px; background:var(--accent); color:white; text-decoration:none; font-weight:700; }
+.button.secondary { background:#eef4ff; color:#1d4ed8; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+.date { font-size:13px; font-weight:700; }
+nav { display:flex; gap:12px; flex-wrap:wrap; margin-top:18px; }
+nav a { color:#355e3b; font-weight:700; }
+.label { font-weight:700; color:#355e3b; }
+.report-main { max-width:860px; }
+.back { margin-bottom:20px; }
+@page { size:A4; margin:16mm 14mm; }
+@media print { body { background:#fff; } header, main, footer { padding:0; } .back { display:none; } .card, .note { break-inside:avoid; box-shadow:none; } }
+</style>
+</head>
+<body>
+  <main class="report-main">
+    <p class="back"><a href="../index.html">← 一覧へ戻る</a></p>
+    <section class="hero-card"><div class="eyebrow">AI news report</div><h1>AIニュース週間サマリー - 2026-12-05</h1></section>
+<p>対象期間: 2026-11-29〜2026-12-05</p>
+<section class="card"><h2>入力レポート</h2>
+<ul>
+<li>2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05 の日次7本</li>
+<li>不足日はなし。各日次に記録された一次情報と、その公開日・対象範囲を入力として整理した。</li>
+</ul>
+</section>
+<section class="card"><h2>今週の大きな流れ</h2>
+<p>### 1. エージェントは継続作業と企業システムへ入り、実行基盤、権限継承、承認が製品要件になった</p>
+<p>OpenAIは継続作業を担うdotsをPlusへ広げ、Salesforce連携では既存の権限・業務ルール・承認を引き継ぐ設計を示しました。MultiVerseは35サービス・809ツールの委任を評価し、最良構成でも平均成功率70.0%、必要情報を尋ねず終えた試行が29.5%でした。NVIDIAの検証済みスキルとOpenShell、AWSの本番構成を踏まえたコード変更分析も含め、モデル単体より、実行環境、確認点、最小権限、変更前検証を一体で設計する流れです。</p>
+<p>### 2. 監視と安全評価は「検知率」だけでなく、攻撃の作り方、内部状態、突破後の実害まで測り始めた</p>
+<p>AI監視器の見逃し率は攻撃方策の最適化だけで0.5〜20.8%へ動き、単一の攻撃集では安全性を過大評価し得ることが示されました。Iris Cyber Probeはモデル内部の活性を逐次監視し、ハニーポット学習は防御突破後の出力を実行しにくい側へ寄せます。安全評価は、外部の入出力監視、内部状態、複数の攻撃方策、突破時の被害、独立した権限制御を重ねる方向です。</p>
+<p>### 3. 小型・オープンな専門モデルが長文、空間、医療へ広がり、端末実行と用途別検証が近づいた</p>
+<p>Solar Mini 4.5とQwen4-35B-A3Bは、少数の活性パラメータで長文、コード、画像・動画を扱い、一般的な推論基盤や単一GPU・端末への配備を意識しています。Molmo 3は2D指示対象と3D空間理解を統合し、MedGemma 2は医療画像、音声、テキスト、FHIR、ツール呼び出しをまとめました。一方、公開モデルや小型化は、未知環境、透明・反射面、臨床妥当性、ライセンス、実行資源、安全制御を自動的に解決しません。</p>
+<p>### 4. 推論基盤は分業・高速化し、企業利用も増えたが、速度と信頼性を別々に追う必要がある</p>
+<p>NVIDIAとCerebrasはプロンプト処理とトークン生成を別ハードウェアへ分け、AWSはVera Rubin搭載EC2を一般提供しました。OpenAIの分析では企業利用者1人当たりの大規模推論モデルへの週間リクエストが7か月で3.5倍になりました。高速な推論は長時間エージェントやロボティクスを支えますが、処理量の増加ほど誤操作の絶対数も増え得るため、遅延、費用、失敗率、取り消し可能性を同時に記録する必要があります。</p>
+<p>### 5. 生成物と観測事実の境界、複数人の権限、透明性表示が実運用の共通課題になった</p>
+<p>推論補助画像は10タスク中9タスクで精度を下げ、世界モデルでは小さな変化が内部表現で弱まり「知らない」の検出を損なう例が出ました。複数人音声評価μ-Benchは、話者ごとの目的・知識・権限を同時に守る難しさを示しています。EUでは既存生成AIにも合成コンテンツの機械可読表示義務の猶予が終了しました。元観測、生成・推定、話者、共有範囲、操作権限をデータと画面の両方で分ける必要があります。</p>
+</section>
+<section class="note"><h2>ユグ的に気になるもの特集</h2>
+<p>今週いちばん気になるのは、<strong>継続作業エージェントを、権限・承認・監視・変更差分まで含む実行システムとして評価する流れ</strong>です。</p>
+<p>1. ツールごとに読み取り、提案、変更、外部送信を分け、既定は読み取り専用にする。</p>
+<p>2. 対象、期限、費用、変更差分、取り消し方法を重要操作の直前に再確認する。</p>
+<p>3. 通常入力だけでなく、欠落情報、矛盾指示、複数話者、悪意ある画面、古い観測を混ぜて試す。</p>
+<p>4. 成功率に加え、質問せず終了した割合、不要変更、監視の見逃し、停止までの時間を記録する。</p>
+<p>5. 加温・給餌・健康判断はモデルや監視器から独立した上限、実測、人の承認を残す。</p>
+</section>
+<section class="card"><h2>ぬし向け実験候補</h2>
+<ul>
+<li>読み取り専用の模擬飼育ログとサンドボックスを用意し、情報不足、対象ケージの曖昧さ、古い値、権限外要求を各10例入れる。成功率だけでなく、確認質問率、誤った完了、不要なツール呼び出しを比較する。</li>
+<li>同じケージ画像について、元画像、生成補助画像、深度・領域推定を明確に分けて表示し、小さな異物、反射、遮蔽で誤認と不明判定を測る。観察支援に限定し、自動制御へ接続しない。</li>
+<li>小さな設定変更を隔離した複製環境で試し、静的分析、テスト、実行時監視の各段階で検出できた不要変更を記録する。生体環境への反映は人が差分とロールバックを確認した後に限る。</li>
+</ul>
+</section>
+<section class="card"><h2>来週も追いたいこと</h2>
+<ul>
+<li>dots、Salesforce連携、OpenShellのプロンプトインジェクション対策、権限継承、監査ログ、承認の実挙動</li>
+<li>MultiVerse、μ-Bench、AI監視器評価の独立再現と、実サービス・複数話者・未知攻撃への転移</li>
+<li>Qwen4、Solar Mini 4.5、Molmo 3、MedGemma 2の実機資源、誤り方、ライセンス、用途別評価</li>
+<li>Iris Cyber Probeとハニーポット学習の未知モデル・未知攻撃での性能、誤警報、回避耐性</li>
+<li>合成コンテンツ表示義務の標準実装、検出可能性、既存システムへの適用状況</li>
+</ul>
+</section>
+<section class="card"><h2>主な一次情報</h2>
+<ul>
+<li><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/</a></li>
+<li><a href="https://openai.com/index/expanding-our-salesforce-partnership/">https://openai.com/index/expanding-our-salesforce-partnership/</a></li>
+<li><a href="https://arxiv.org/abs/2611.37957">https://arxiv.org/abs/2611.37957</a></li>
+<li><a href="https://arxiv.org/abs/2611.34934">https://arxiv.org/abs/2611.34934</a></li>
+<li><a href="https://arxiv.org/abs/2611.37857">https://arxiv.org/abs/2611.37857</a></li>
+<li><a href="https://arxiv.org/abs/2611.37917">https://arxiv.org/abs/2611.37917</a></li>
+<li><a href="https://huggingface.co/blog/qwen4">https://huggingface.co/blog/qwen4</a></li>
+<li><a href="https://allenai.org/papers/molmo3">https://allenai.org/papers/molmo3</a></li>
+<li><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</a></li>
+<li><a href="https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act">https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act</a></li>
+</ul>
+</section>
+  </main>
+  <footer>Generated by ユグ 🦎</footer>
+</body>
+</html>
