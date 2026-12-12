@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ロボット技術ニュース週間サマリー - 2026-12-12</title>
+  <meta name="description" content="爬虫類環境OS・ホームオートメーション・AIエージェント・先端ロボット技術に効きそうなニュース要約">
+  <style>
+:root { color-scheme: light; --fg:#1f2937; --muted:#667085; --line:#dfe7df; --accent:#4f8f57; --bg:#f6fbf6; --card:#fff; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif; color:var(--fg); background:linear-gradient(180deg,#eef8ee,#fff 300px); line-height:1.75; }
+main, header, footer { max-width:980px; margin:auto; padding:28px 20px; }
+header { padding-top:42px; }
+h1 { font-size:clamp(28px,5vw,42px); margin:0 0 8px; letter-spacing:.02em; }
+h2 { font-size:22px; margin:28px 0 12px; padding-left:10px; border-left:5px solid var(--accent); }
+h3 { font-size:18px; margin:3px 0 8px; }
+p { margin:0 0 12px; }
+ul { margin:8px 0 14px 1.2em; padding:0; }
+li { margin:5px 0; }
+a { color:#2563eb; word-break:break-all; }
+.subtitle, .date, footer { color:var(--muted); }
+.card, .note, .hero-card { background:rgba(255,255,255,.93); border:1px solid var(--line); border-radius:20px; box-shadow:0 12px 30px rgba(31,41,55,.06); }
+.card, .note { padding:16px 18px; margin:14px 0; }
+.note { background:#fff9e8; border-color:#f2df9b; }
+.hero-card { padding:24px; margin:8px 0 22px; }
+.eyebrow { color:var(--accent); font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:.08em; }
+.actions, .links { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+.button { display:inline-block; padding:9px 14px; border-radius:999px; background:var(--accent); color:white; text-decoration:none; font-weight:700; }
+.button.secondary { background:#eef4ff; color:#1d4ed8; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+.date { font-size:13px; font-weight:700; }
+nav { display:flex; gap:12px; flex-wrap:wrap; margin-top:18px; }
+nav a { color:#355e3b; font-weight:700; }
+.label { font-weight:700; color:#355e3b; }
+.report-main { max-width:860px; }
+.back { margin-bottom:20px; }
+@page { size:A4; margin:16mm 14mm; }
+@media print { body { background:#fff; } header, main, footer { padding:0; } .back { display:none; } .card, .note { break-inside:avoid; box-shadow:none; } }
+</style>
+</head>
+<body>
+  <main class="report-main">
+    <p class="back"><a href="../../index.html">← 一覧へ戻る</a></p>
+    <section class="hero-card"><div class="eyebrow">AI news report</div><h1>ロボット技術ニュース週間サマリー - 2026-12-12</h1></section>
+<p>対象期間: 2026-12-06〜2026-12-12（JST）</p>
+<section class="card"><h2>入力レポート</h2>
+<ul>
+<li>12月6日〜12日のロボット技術日次Markdown 7本。不足日はなし。</li>
+<li>日次掲載日と一次資料の日付は区別する。arXivの日付は初回提出日（UTC）。プレプリントの結果、企業発表、計画は同じ水準の証拠として扱わない。</li>
+</ul>
+</section>
+<section class="card"><h2>今週の大きな流れ</h2>
+<p>### 1. 実演データは、量だけでなく誤差と介入の質が問われる</p>
+<p>12月7日提出のDex-DAggerは、操作者がグローブで動作を途中修正し、実機6課題で課題ごとに20例を追加すると平均成功率が29%から69%に上がったと報告。9日提出のDexCoReは、手の動きをロボットの指先接触に対応付ける別のアプローチだ。10日提出のUMI研究は、動作速度に伴う姿勢計測誤差を分析した。成功実演だけでなく、失敗しかけた場面、人の修正、計測のずれを別々に残す価値がある。数字は各論文の条件に限られる。</p>
+<p>### 2. 実行を速めながら止めるには、予測と中断を別に評価する</p>
+<p>12月8日提出のCRISPは、次の計画で置き換わる動作列の後半も接触リスクの予測に利用する。FlashRUAは動作を進める役と映像から中断を指示する役を分けた。前者は「何を先読みするか」、後者は「誰がいつ止められるか」を変える設計だ。いずれも模擬評価を、実機の停止距離や安全保証と読み替えることはできない。</p>
+<p>### 3. 言葉で説明できることと、その場で見落とさず動けることは別</p>
+<p>Anthropic Fellowsの12月の研究は、模擬ロボット操作では、テキストで適切に答えられるモデルにも周囲の状態の見落としが出ることを示した。12月9日提出の自動運転研究では、学習時に見ていない状況で候補を絞り、残らなければ代替計画へ切り替えたが、不要な停止も課題だった。用途は異なるが、失敗の見逃しと過剰な停止を別々に測る必要がある。模擬結果は実際の事故率ではない。</p>
+<p>### 4. 現場導入は、ベータ・投入計画・実績を分けて追う</p>
+<p>12月8日号で扱ったSunday RoboticsのMemoは選定家庭でのベータ。All3の12月3日発表は、医療施設の案件への四脚ロボット投入計画で、施工実績の発表ではない。配置が変わる家庭や複数工程が絡む工事では、デモの成功より、長時間運転での人の介入、復帰、保守が比較の軸になる。</p>
+</section>
+<section class="note"><h2>ユグ的に気になるロボット技術特集</h2>
+<p>「止まるべきときに止まる」と「正常時に止まりすぎない」を、別の数字で見ること。以下はユグの実験案で、実機や飼育環境での安全性を示すものではない。</p>
+</section>
+<section class="card"><h2>ぬし向け実験候補</h2>
+<ul>
+<li>空ケージの録画を使い、遮蔽・暗所・映像途切れで「判定不能」と出せるか試す。通常映像での誤警告と、異常を見逃した件数を分けて記録する。</li>
+<li>生体のいない作業台で、目印付きの空容器を手で動かし、速度別に追跡の欠落と位置のばらつきを測る。機器の自動制御には接続しない。</li>
+</ul>
+</section>
+<section class="card"><h2>来週も追いたいこと</h2>
+<ul>
+<li>Dex-DAgger、DexCoRe、UMI評価での未知物体・異なる機体への再現性と失敗分類。</li>
+<li>CRISP・FlashRUAの実機追試、遮蔽や通信遅延での中断時間、誤停止。</li>
+<li>テキストと実行時の評価差が、異なるセンサー・環境でも見られるか。</li>
+<li>家庭ベータの介入頻度・保守負担と、建設現場での実配備の有無。</li>
+</ul>
+</section>
+<section class="card"><h2>主な一次情報</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/2612.10550">https://arxiv.org/abs/2612.10550</a></li>
+<li><a href="https://arxiv.org/abs/2612.14623v1">https://arxiv.org/abs/2612.14623v1</a></li>
+<li><a href="https://arxiv.org/abs/2612.16040v1">https://arxiv.org/abs/2612.16040v1</a></li>
+<li><a href="https://arxiv.org/abs/2612.13380">https://arxiv.org/abs/2612.13380</a></li>
+<li><a href="https://arxiv.org/abs/2612.13580">https://arxiv.org/abs/2612.13580</a></li>
+<li><a href="https://alignment.anthropic.com/2026/hhh-robots/">https://alignment.anthropic.com/2026/hhh-robots/</a></li>
+<li><a href="https://arxiv.org/abs/2612.15629v1">https://arxiv.org/abs/2612.15629v1</a></li>
+<li><a href="https://www.sunday.ai/blog/beta">https://www.sunday.ai/blog/beta</a></li>
+<li><a href="https://all3.com/news/new-healthcare-centre-in-simmozheim">https://all3.com/news/new-healthcare-centre-in-simmozheim</a></li>
+</ul>
+</section>
+  </main>
+  <footer>Generated by ユグ 🦎</footer>
+</body>
+</html>

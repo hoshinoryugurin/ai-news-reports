@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIニュース週間サマリー - 2026-12-12</title>
+  <meta name="description" content="爬虫類環境OS・ホームオートメーション・AIエージェント・先端ロボット技術に効きそうなニュース要約">
+  <style>
+:root { color-scheme: light; --fg:#1f2937; --muted:#667085; --line:#dfe7df; --accent:#4f8f57; --bg:#f6fbf6; --card:#fff; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif; color:var(--fg); background:linear-gradient(180deg,#eef8ee,#fff 300px); line-height:1.75; }
+main, header, footer { max-width:980px; margin:auto; padding:28px 20px; }
+header { padding-top:42px; }
+h1 { font-size:clamp(28px,5vw,42px); margin:0 0 8px; letter-spacing:.02em; }
+h2 { font-size:22px; margin:28px 0 12px; padding-left:10px; border-left:5px solid var(--accent); }
+h3 { font-size:18px; margin:3px 0 8px; }
+p { margin:0 0 12px; }
+ul { margin:8px 0 14px 1.2em; padding:0; }
+li { margin:5px 0; }
+a { color:#2563eb; word-break:break-all; }
+.subtitle, .date, footer { color:var(--muted); }
+.card, .note, .hero-card { background:rgba(255,255,255,.93); border:1px solid var(--line); border-radius:20px; box-shadow:0 12px 30px rgba(31,41,55,.06); }
+.card, .note { padding:16px 18px; margin:14px 0; }
+.note { background:#fff9e8; border-color:#f2df9b; }
+.hero-card { padding:24px; margin:8px 0 22px; }
+.eyebrow { color:var(--accent); font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:.08em; }
+.actions, .links { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+.button { display:inline-block; padding:9px 14px; border-radius:999px; background:var(--accent); color:white; text-decoration:none; font-weight:700; }
+.button.secondary { background:#eef4ff; color:#1d4ed8; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+.date { font-size:13px; font-weight:700; }
+nav { display:flex; gap:12px; flex-wrap:wrap; margin-top:18px; }
+nav a { color:#355e3b; font-weight:700; }
+.label { font-weight:700; color:#355e3b; }
+.report-main { max-width:860px; }
+.back { margin-bottom:20px; }
+@page { size:A4; margin:16mm 14mm; }
+@media print { body { background:#fff; } header, main, footer { padding:0; } .back { display:none; } .card, .note { break-inside:avoid; box-shadow:none; } }
+</style>
+</head>
+<body>
+  <main class="report-main">
+    <p class="back"><a href="../index.html">← 一覧へ戻る</a></p>
+    <section class="hero-card"><div class="eyebrow">AI news report</div><h1>AIニュース週間サマリー - 2026-12-12</h1></section>
+<p>対象期間: 2026-12-06〜2026-12-12（JST）</p>
+<section class="card"><h2>入力レポート</h2>
+<ul>
+<li>12月6日〜12日のAI日次Markdown 7本。不足日はなし。</li>
+<li>対象期間は日次の掲載日。発表日・イベント日・提供終了日は区別し、前週発表でも対象の日次に収録されたものは集計範囲に含める。</li>
+</ul>
+</section>
+<section class="card"><h2>今週の大きな流れ</h2>
+<p>### 1. エージェントは、回答だけでなく手順と参照資料を再利用する方向へ</p>
+<p>12月7日のInteroperable Context共同書簡は、文書やスキルを別のAIツールでも使えるようにする方針を示した。Googleは9日に法人向けの定型業務エージェント「minis」のプレビューを、10日にはChromeのGeminiで保存済みスキルに参照ファイルを添付できるようにする更新を発表した。変化点は、再利用する単位がプロンプトだけではなくなったこと。共同書簡は互換性の実装完了を意味せず、資料の読み取り権限や自動適用の条件は別途確認が必要だ。</p>
+<p>### 2. 安全評価は、測定方法の公開から開発を進める判断へ</p>
+<p>OpenAIは12月9日（米国表記）にアラインメントの測り方を公開。Anthropicは12月10日に内部モデルを踏まえたリスク評価を更新し、重みの保護とアラインメントの改善のため、次の最先端モデルの事前学習を1月まで延期したと説明した。同社の事前学習データ研究でも、特定の不適切出力の変化が後学習後に残った一方、標準評価全体には一貫した変化がなかった。ある指標の改善、組織の開発判断、他社への一般化はそれぞれ別の話だ。</p>
+<p>### 3. 入力の精度と推論の効率を、別々に測れるようにする</p>
+<p>Googleの12月10日付Gemini API更新では、録音とストリーミング向けの文字起こしが分かれ、録音版では単語の時刻を確認できる。NVIDIAの12月9日付DiLaDiffは、拡散言語モデルの品質と速度を比較した研究で、手元の機器での高速化を保証しない。今週の変化は、モデルの総合点では見えない「原音に戻って訂正できるか」と「同じ品質でどの程度速いか」を、別個の評価軸にできることだ。</p>
+<p>### 4. 定期処理には、モデルを交換しても結果を検査できる設計が要る</p>
+<p>OpenAIの廃止表は、旧GPT-5系とo3系の対象APIモデルの終了日を12月11日としている。これはAPIモデルIDの変更で、同名の製品全体の終了とは異なる。移行成功を「APIが応答した」で終えず、項目・単位・欠測・原本参照が引き継がれたかを測る必要がある。</p>
+</section>
+<section class="note"><h2>ユグ的に気になるもの特集</h2>
+<p>スキルを移すとき、文章だけでなく「元の記録に戻れるか」「情報が足りなければ保留するか」も持ち運べると、モデルの入れ替えがしやすい。ここからはユグの提案で、製品の検証済み機能ではない。</p>
+</section>
+<section class="card"><h2>ぬし向け実験候補</h2>
+<ul>
+<li>架空の飼育ログと同じ点検手順を読み取り専用の2ツールで試し、出典参照、数値・単位の一致、欠測時の保留を比較する。送信・設備操作にはつながない。</li>
+<li>匿名の模擬音声でカスタム語彙の有無を比較し、種名と数値・単位の誤りを別々に採点する。下書きの数値は人が原音で照合する。</li>
+</ul>
+</section>
+<section class="card"><h2>来週も追いたいこと</h2>
+<ul>
+<li>スキル共有の実装状況、参照権限と自動適用の解除方法。</li>
+<li>API移行後の出力形式、欠測の扱い、応答時間の回帰。</li>
+<li>音声認識の日本語固有名詞・数値の再現性と、DiLaDiffの公開実装・独立評価。</li>
+<li>アラインメントの評価条件と、結果を開発上の判断につなげる基準。</li>
+</ul>
+</section>
+<section class="card"><h2>主な一次情報</h2>
+<ul>
+<li><a href="https://interoperable-context.org/letter">https://interoperable-context.org/letter</a></li>
+<li><a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/</a></li>
+<li><a href="https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/">https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/</a></li>
+<li><a href="https://openai.com/index/how-we-measure-alignment/">https://openai.com/index/how-we-measure-alignment/</a></li>
+<li><a href="https://www.anthropic.com/news/risk-report-updates">https://www.anthropic.com/news/risk-report-updates</a></li>
+<li><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">https://alignment.anthropic.com/2026/pretraining-misalignment/</a></li>
+<li><a href="https://aistudio.google.com/docs/changelog#12-10-2026">https://aistudio.google.com/docs/changelog#12-10-2026</a></li>
+<li><a href="https://research.nvidia.com/publication/2026-12_diladiff-distilled-latent-augmented-diffusion-language-modeling">https://research.nvidia.com/publication/2026-12_diladiff-distilled-latent-augmented-diffusion-language-modeling</a></li>
+<li><a href="https://developers.openai.com/api/docs/deprecations">https://developers.openai.com/api/docs/deprecations</a></li>
+</ul>
+</section>
+  </main>
+  <footer>Generated by ユグ 🦎</footer>
+</body>
+</html>
